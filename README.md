@@ -16,7 +16,7 @@ This repository provides the **pretraining implementation**. The pretrained visi
 ## Installation
 
 ```bash
-git clone https://github.com/YOUR-GITHUB-USERNAME/HandXFM.git
+git clone git@github.com:YUESAI/HandXFM.git
 cd HandXFM
 
 pip install -r requirements.txt
