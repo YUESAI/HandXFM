@@ -39,11 +39,11 @@ python scripts/pretrain.py \
   --chest-model /path/to/chest-xray-vit \
   --output-dir ./checkpoints \
   --epochs 10 \
-  --batch-size 128 \
+  --batch-size 512 \
   --num-workers 8 \
   --mask-type edge \
   --mask-ratio 0.5 \
-  --mask-edge-alpha 0.8 \
+  --mask-edge-alpha 0.5 \
   --cls-loss-weight 0.01 \
   --use-ema \
   --ema-m 0.996 \
@@ -51,8 +51,8 @@ python scripts/pretrain.py \
   --enc-lr 3e-5 \
   --head-lr 1e-4 \
   --freeze-epochs 2 \
-  --optimizer adam \
-  --save-every 1
+  --optimizer adamw \
+  --save-every 5
 ```
 
 The example uses representative training settings. The original training configuration and optimizer should be verified before attempting exact experimental reproduction.
