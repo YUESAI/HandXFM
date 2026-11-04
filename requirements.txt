@@ -1,0 +1,7 @@
+
+torch
+torchvision
+transformers
+open_clip_torch
+numpy
+Pillow
